@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+   <formatVersion>7</formatVersion>
+   <include>./../theme.xml</include>
+
+   <view name="system, detailed, video">
+      <image name="logo">
+         <path>./system.png</path>
+      </image>
+   </view>
+</theme>

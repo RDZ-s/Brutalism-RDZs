@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+   <formatVersion>7</formatVersion>
+
+   <variables>
+      <themeFont>./_inc/fonts/Inter-Black.ttf</themeFont>
+      <cAsfalto>0a0a0a</cAsfalto>
+      <cHueso>ebebea</cHueso>
+      <cCobalto>293a9f</cCobalto>
+      <cGris>808080</cGris>
+   </variables>
+
+   <view name="system, basic, detailed, video">
+      <image name="background" extra="true">
+         <path>./_inc/images/bg_brutal.png</path>
+         <origin>0 0</origin>
+         <pos>0 0</pos>
+         <size>1 1</size>
+         <zIndex>1</zIndex>
+      </image>
+   </view>
+
+   <view name="system">
+      <carousel name="systemcarousel">
+         <type>vertical</type>
+            <!--Antes pos 0.05 0-->
+         <pos>0.03 0.10</pos> 
+            <!--Antes size 0.40-->
+         <size>0.60 0.80</size>
+         <logoAlignment>left</logoAlignment>
+         <logoScale>1.7</logoScale>
+         <maxLogoCount>5</maxLogoCount>
+         <zIndex>5</zIndex>
+         <color>00000000</color>
+      </carousel>
+      
+      <text name="systemInfo"> 
+            <!--Antes pos 0.50 0.10-->  
+         <pos>0.50 0.01</pos>
+            <!--Antes size 0.35 0.1-->
+         <size>0.45 0.1</size>
+         <alignment>right</alignment>
+         <color>${cCobalto}</color>
+         <fontPath>${themeFont}</fontPath>
+         <fontSize>0.035</fontSize>
+         <zIndex>6</zIndex>
+      </text>  
+   </view>
+
+   <view name="basic, detailed, video">
+      <textlist name="gamelist">
+            <!--Antes pos 0.05 0.1-->
+         <pos>0.03 0.1</pos>
+            <!--Antes size 0.50 0.8-->
+         <size>0.60 0.8</size>
+         <alignment>left</alignment>
+         <fontPath>${themeFont}</fontPath>
+         <fontSize>0.045</fontSize>
+            <!--Antes lineSpacing 1.2-->
+         <lineSpacing>1.5</lineSpacing>
+         <primaryColor>${cHueso}</primaryColor>
+         <secondaryColor>${cGris}</secondaryColor>
+         <selectorColor>${cCobalto}</selectorColor>
+         <selectedColor>${cAsfalto}</selectedColor>
+         <zIndex>5</zIndex>
+      </textlist>
+   </view>
+
+   <view name="detailed, video">
+      <image name="logo">
+            <!--Antes pos 0.60 0.1-->
+         <pos>0.65 0.1</pos>
+            <!--Antes maxSize 0.35 0.15-->
+         <maxSize>0.30 0.15</maxSize>
+         <origin>0 0</origin>
+         <zIndex>5</zIndex>
+      </image>
+
+      <video name="md_video">
+            <!--Antes pos 0.60 0.1-->
+         <pos>0.65 0.3</pos>
+            <!--Antes maxSize 0.35 0.6-->
+         <maxSize>0.30 0.6</maxSize>
+         <origin>0 0</origin>
+         <delay>0.2</delay>
+         <showSnapshotNoVideo>true</showSnapshotNoVideo>
+         <showSnapshotDelay>false</showSnapshotDelay>
+         <zIndex>4</zIndex>
+      </video>
+      <image name="md_image">
+            <!--Antes pos 0.60 0.1-->
+         <pos>0.65 0.3</pos>
+            <!--Antes maxSize 0.35 0.6-->
+         <maxSize>0.30 0.6</maxSize>
+         <origin>0 0</origin>
+         <zIndex>3</zIndex>
+      </image>
+   </view>
+
+   <view name="menu">
+      <menuBackground name="menubg">
+         <color>${cAsfalto}</color> </menuBackground>
+      <menuText name="menutext, menutitle">
+         <fontPath>${themeFont}</fontPath>
+         <fontSize>0.035</fontSize>
+         <color>${cHueso}</color>
+         <selectorColor>${cCobalto}</selectorColor>
+         <selectedColor>${cHueso}</selectedColor>
+        </menuText>
+   </view>
+
+   <view name="system, basic, detailed, video">
+      <helpsystem name="help">
+         <fontPath>${themeFont}</fontPath>
+            <!--Antes fontSize 0.035-->
+         <fontSize>0.025</fontSize>
+            <!--Antes cHueso-->
+         <textColor>${cAsfalto}</textColor>
+            <!--Antes cCobalto-->
+         <iconColor>${cAsfalto}</iconColor>
+      </helpsystem>
+   </view>
+  
+</theme>
