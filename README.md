@@ -1,7 +1,7 @@
 ---
 theme: Brutalist OS Theme
 design: VANK & RDZs
-instagram: https://www.instagram.com/__vank._
+instagram: https://www.instagram.com/rdzs.lab
 version: 0.2
 ---
 
